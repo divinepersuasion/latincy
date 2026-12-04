@@ -17924,7 +17924,7 @@ vestrorum Saturno, ut opinor, signatur.<cc:s n="17" parent_pid="41:2.11;2">
               <cc:w xml:id="w12125" lemma="Jovis|Jupiter" pos="N:abl"><persName type="deity" subtype="theonym" ref="#iuppiter">Ioue</persName></cc:w>
               <cc:w xml:id="w12126" lemma="qui" pos="REL">quam</cc:w>
               <cc:w xml:id="w12127" lemma="coelum|coelus" pos="N:nom"><persName type="deity" subtype="theonym" ref="#coelum">Coelum</persName></cc:w>
-              <cc:w xml:id="w12128" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Satruno</persName></cc:w>
+              <cc:w xml:id="w12128" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturno</persName></cc:w>
               <cc:w xml:id="w12129" lemma="de" pos="PREP">de</cc:w>
               <cc:w xml:id="w12130" lemma="coelum|coelus" pos="N:abl"><persName type="deity" subtype="theonym" ref="#coelum">Coelo</persName></cc:w>
               <cc:w xml:id="w12131" lemma="enim" pos="ADV">enim</cc:w>
